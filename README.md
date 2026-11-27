@@ -1,6 +1,8 @@
 # Jagex Account Creator
 Utilizes the Python DrissionPage library to automate a Chrome browser and sign up for a new Jagex account.
 
+This project is superseded by https://github.com/gavinnn101/jagex-account-creator
+
 ## Notable features:
 * Takes ~15 seconds per account without 2FA enabled. 
 * Takes ~25 seconds per account with 2FA enabled.
